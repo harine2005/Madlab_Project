@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main Theme -->
+    <color name="background">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#2D2D5E</color>
+    <color name="text_secondary">#999999</color>
+    <color name="text_hint">#B0B0B0</color>
+
+    <!-- Primary -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#5A52E0</color>
+
+    <!-- Text on Primary -->
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_primary_secondary">#E0E0FF</color>
+    <color name="text_on_primary_muted">#CFCFFF</color>
+
+    <!-- Status -->
+    <color name="success">#4CAF50</color>
+
+    <color name="header_start">#6C63FF</color>
+    <color name="header_end">#8B80FF</color>
+
+</resources>

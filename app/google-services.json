@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "196725403002",
+    "project_id": "madlab-project-23fc8",
+    "storage_bucket": "madlab-project-23fc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196725403002:android:e15f71c355dd42a2967ac3",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw4EjHS6cvfRefQyn1B7wJ-1F9wXDIHVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

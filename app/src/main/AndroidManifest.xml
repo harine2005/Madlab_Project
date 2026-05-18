@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+
+        android:label="@string/app_name"
+
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        tools:targetApi="31">
+
+        <!-- Splash Screen (Launcher Activity) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Main App Screen -->
+        <activity android:name=".MainActivity" />
+
+        <!-- Task Details Screen -->
+        <activity android:name=".TaskDetailsActivity" />
+
+        <!-- Login Screen -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- Register Screen -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- Add Task Screen -->
+        <activity
+            android:name=".AddTaskActivity"
+            android:exported="false" />
+
+        <!-- Edit Task Screen -->
+        <activity
+            android:name=".EditTaskActivity"
+            android:exported="false" />
+
+        <!-- Add inside <application> -->
+        <activity android:name=".EditProfileActivity"
+            android:exported="false"/>
+
+        <receiver android:name=".ReminderReceiver"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>
